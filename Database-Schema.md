@@ -1,4 +1,5 @@
-[DB Schema Link] (https://dbdiagram.io/d/66c6509aa346f9518cb88cba![](<iframe width="560" height="315" src='https://dbdiagram.io/e/66c6509aa346f9518cb88cba/66c650bca346f9518cb88f79'> </iframe>))
+
+[DB Schema Link] (https://dbdiagram.io/d/66c6509aa346f9518cb88cba)
 
 ## `Users`
 

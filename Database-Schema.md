@@ -1,5 +1,5 @@
 
-[DB Schema Link] (https://dbdiagram.io/d/66c6509aa346f9518cb88cba)
+# [DB Schema Link](https://dbdiagram.io/d/66c6509aa346f9518cb88cba)
 
 ## `Users`
 

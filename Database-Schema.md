@@ -24,17 +24,25 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
-| income      | integer   | not null              |
-| expenses    | integer   | not null              |
-| goals       | integer   | not null              |
-| start_date  | timestamp | not null              |
-| end_date    | timestamp | not null              |
+| start_date  | date      | not null              |
+| end_date    | date      | not null              |
 | created_at  | timestamp | not null              |
 | updated_at  | timestamp | not null              |
 
 * `user_id` references `Users` table
 
-## `Sources`
+## `Budget Items`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| budget_id   | integer   | not null, foreign key |
+| item_type   | date      | not null              |
+| item_id     | date      | not null              |
+
+* `budget_id` references `Budgets` table
+
+## `Income Sources`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -42,7 +50,7 @@
 | user_id     | integer   | not null, foreign key |
 | name        | string    | not null              |
 | amount      | integer   | not null              |
-| frequency   | integer   | not null              |
+| frequency   | string    | not null              |
 | created_at  | timestampz| not null              |
 | updated_at  | timestampz| not null              |
 
@@ -71,35 +79,11 @@
 | name          | string    | not null              |
 | category      | string    | not null              |
 | amount        | integer   | not null              |
-| end_date      | time      | not null              |
+| end_date      | date      | not null              |
 | created_at    | timestampz| not null              |
 | updated_at    | timestampz| not null              |
 
 * `user_id` references `Users` table
-
-## `Boards`
-
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| user_id       | integer   | not null, foreign key          |
-| name          | string    | not null                       |
-| created_at    | timestampz| not null                       |
-| updated_at    | timestampz| not null                       |
-
-* `user_id` references `Users` table
-
-## `BoardImages`
-
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| board_id      | integer   | not null, foreign key          |
-| url           | string    | not null         |
-| created_at    | timestampz| not null                       |
-| updated_at    | timestampz| not null                       |
-
-* `board_id` references `Boards` table
 
 ## `Bookmarks`
 
@@ -119,8 +103,8 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| image_url     | string    | not null                       |
-| name          | string    | not null                       |
-| text          | string    | not null                       |
+| title         | string    | not null                       |
+| url           | string    | not null                       |
+| text          | text      | not null                       |
 | created_at    | timestampz| not null                       |
 | updated_at    | timestampz| not null                       |

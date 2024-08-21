@@ -2,8 +2,8 @@
 
 ## Income Sources
 1. Users should be able to create new Sources.
-2. Users should be able to view their current Source(s).
-3. Users should be able to edit their current Source(s).
+2. Users should be able to view a list of their current Source(s).
+3. Users should be able to edit existing Source(s).
 4. Users should be able to delete any of their Source(s).
 ## Expenses
 1. Users should be able to create a new Expense.
@@ -16,22 +16,12 @@
 3. Users should be able to update their Goal(s).
 4. Users should be able to delete their Goal(s).
 ## Budgets
-1. Users should be able to create a new Budget.
-2. Users should be able to view their Budget(s).
+1. Users should be able to create a new Budget by selecting income sources, expenses, and goals.
+2. Users should be able to view their Budget(s) and detailed breakdowns.
 3. Users should be able to edit their current Budget(s).
 4. Users should be able to delete their Budget(s).
-## Boards
-1. Users should be able to create a Board.
-2. Users should be able to view their Board(s).
-3. Users should be able to edit their current Board(s).
-4. Users should be able to delete their Board(s).
-## Comments
-1. Users should be able to create a new Comment.
-2. Users should be able to view their posted Comment(s).
-3. Users should be able to edit their posted Comment(s).
-4. Users should be able to delete their Comment(s).
 ## Bookmarks
-1. Users should be able to add Bookmarks.
-2. Users should be able to view their Bookmarks.
-3. Users should be able to delete their Bookmarks.
+1. Users should be able to Bookmark educational articles or videos.
+2. Users should be able to view a list of their Bookmark(s).
+3. Users should be able to delete any Bookmark(s).
 

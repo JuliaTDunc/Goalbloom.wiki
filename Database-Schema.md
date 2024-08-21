@@ -1,4 +1,4 @@
-[DB Schema Link] (https://dbdiagram.io/e/66c53954a346f9518c9e5b36)
+[DB Schema Link] (https://dbdiagram.io/d/66c6509aa346f9518cb88cba![](<iframe width="560" height="315" src='https://dbdiagram.io/e/66c6509aa346f9518cb88cba/66c650bca346f9518cb88f79'> </iframe>))
 
 ## `Users`
 
@@ -15,7 +15,6 @@
 * `Users` has many `Sources` associations
 * `Users` has many `Expenses` associations
 * `Users` has many `Goals` associations
-* `Users` has many `Boards` associations
 * `Users` has many `Bookmarks` associations
 
 ## `Budgets`
@@ -108,3 +107,5 @@
 | text          | text      | not null                       |
 | created_at    | timestampz| not null                       |
 | updated_at    | timestampz| not null                       |
+
+*`Articles` has a one-to-one Association with `Bookmarks`

@@ -24,4 +24,9 @@
 1. Users should be able to Bookmark educational articles or videos.
 2. Users should be able to view a list of their Bookmark(s).
 3. Users should be able to delete any Bookmark(s).
+## Reminders
+1. Users should be able to create a new Reminder by inputting a name, date, and description
+2. Users should be able to view their Reminder(s).
+3. Users should be able to edit their Reminder(s).
+4. Users should be able to delete their Reminder(s). 
 

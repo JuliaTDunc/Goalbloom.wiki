@@ -110,3 +110,17 @@
 | updated_at    | timestampz| not null                       |
 
 *`Articles` has a one-to-one Association with `Bookmarks`
+
+## `Reminders`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| user_id       | integer   | not null, foreign key          |
+| title         | string    | not null                       |
+| description   | text      | not null                       |
+| date          | date      | not null                       |
+| created_at    | timestampz| not null                       |
+| updated_at    | timestampz| not null                       |
+
+* `user_id` references `Users` table

@@ -42,7 +42,7 @@
 
 * `budget_id` references `Budgets` table
 
-## `Income Sources`
+## `PersonalFinances`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -51,20 +51,8 @@
 | name        | string    | not null              |
 | amount      | integer   | not null              |
 | frequency   | string    | not null              |
-| created_at  | timestampz| not null              |
-| updated_at  | timestampz| not null              |
-
-* `user_id` references `Users` table
-
-## `Expenses`
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
-| name        | string    | not null              |
-| amount      | integer   | not null              |
-| frequency   | string    | not null              |
+| type        | string    | not null              |
+| category    | string    |                       |
 | created_at  | timestampz| not null              |
 | updated_at  | timestampz| not null              |
 

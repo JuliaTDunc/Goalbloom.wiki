@@ -92,8 +92,9 @@
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | title         | string    | not null                       |
-| url           | string    | not null                       |
+| url           | string    |                                |
 | text          | text      | not null                       |
+| source        | string    | not null                       |
 | created_at    | timestampz| not null                       |
 | updated_at    | timestampz| not null                       |
 

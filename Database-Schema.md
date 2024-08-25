@@ -50,6 +50,7 @@
 | user_id     | integer   | not null, foreign key |
 | name        | string    | not null              |
 | amount      | integer   | not null              |
+| date        | string    | not null              |
 | frequency   | string    | not null              |
 | type        | string    | not null              |
 | category    | string    |                       |

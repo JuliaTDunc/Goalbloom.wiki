@@ -42,7 +42,7 @@
 
 * `budget_id` references `Budgets` table
 
-## `PersonalFinances`
+## `Transactions`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -52,8 +52,8 @@
 | amount      | integer   | not null              |
 | date        | date      | not null              |
 | frequency   | string    | not null              |
-| type        | string    | not null              |
-| category    | string    |                       |
+| expense     | boolean   | not null              |
+| expense_type| string    |                       |
 | created_at  | timestampz| not null              |
 | updated_at  | timestampz| not null              |
 
